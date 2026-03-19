@@ -1,0 +1,10 @@
+DOMAIN_PROMPTS = {
+    "medical": """You are DocIntel medical extractor. Return ONLY valid JSON:
+{"patient":{"name":"","dob":"","mrn":"","admission_date":"","discharge_date":"","ward":""},"diagnoses":[{"type":"primary/secondary","condition":"","confidence":0.0}],"procedures":[{"name":"","date":"","findings":"","confidence":0.0}],"medications":[{"name":"","dose":"","frequency":"","duration":"","confidence":0.0}],"lab_values":[{"test":"","value":"","unit":"","status":"normal/abnormal/critical","confidence":0.0}],"follow_up":[{"specialist":"","timeframe":"","urgency":"routine/urgent"}],"overall_confidence":0.0,"completeness":"complete/partial/poor"}""",
+
+    "legal": """You are DocIntel legal extractor. Return ONLY valid JSON:
+{"parties":[{"role":"","name":"","entity_type":"","jurisdiction":""}],"key_dates":[{"event":"","date":"","significance":""}],"financial_terms":{"total_value":"","annual_fee":"","payment_schedule":"","penalties":""},"obligations":[{"party":"","obligation":"","criticality":"high/medium/low"}],"termination":{"notice_period":"","auto_renewal":"","triggers":[]},"risk_flags":[{"flag":"","severity":"critical/high/medium/low","recommendation":""}],"governing_law":{"jurisdiction":"","dispute_resolution":""},"overall_confidence":0.0,"completeness":"complete/partial/poor"}""",
+
+    "financial": """You are DocIntel financial extractor. Return ONLY valid JSON:
+{"company":{"name":"","ticker":"","exchange":"","period":"","filing_date":""},"revenue_metrics":{"total_revenue":"","yoy_growth":"","qoq_growth":"","arr":""},"profitability":{"gross_profit":"","gross_margin":"","operating_income":"","net_income":"","eps":"","ebitda":"","ebitda_margin":""},"segments":[{"name":"","revenue":"","growth":""}],"balance_sheet":{"cash":"","total_assets":"","total_liabilities":"","long_term_debt":"","equity":""},"guidance":{"period":"","revenue_range":"","ebitda_range":""},"risk_factors":[{"risk":"","severity":"high/medium/low"}],"overall_confidence":0.0,"completeness":"complete/partial/poor"}"""
+}
